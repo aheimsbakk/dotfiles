@@ -19,7 +19,9 @@ else
 endif
 
 " --- Formatting ---
-set tabstop=2 shiftwidth=2 expandtab autoindent smartindent
+set tabstop=2 shiftwidth=2 expandtab autoindent
+filetype plugin indent on
+
 set list listchars=nbsp:¬,tab:>\ ,extends:»,precedes:«,trail:•
 
 " --- UI ---
